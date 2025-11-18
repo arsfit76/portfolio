@@ -3,7 +3,7 @@
 export default function Projects() {
   const projects = [
     { title: "E-commerce grocery website", desc: "online grocery store using React.", link: "https://github.com/zaidshaik2134/grocery_store" },
-    { title: "Portfolio", desc: "Personal portfolio built using React", link: "#" },
+    { title: "Portfolio", desc: "Personal portfolio built using React", link: "https://github.com/zaidshaik2134/portfolio" },
     { title: "E-commerce UI", desc: "Responsive e-commerce frontend design.", link: "#" },
      { title: "Portfolio Website", desc: "Personal portfolio built using React.", link: "#" },
     { title: "Weather App", desc: "Fetches real-time weather data.", link: "#" },

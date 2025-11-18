@@ -1,4 +1,4 @@
-import zaidImage from "./assets/zaid.jpg";
+import ars1image from "./assets/ars1.jpeg";
 
 
 export default function Hero() {
@@ -7,7 +7,7 @@ export default function Hero() {
       <div className="hero-content">
         <div className="text">
           <h2>
-            Hello, I'm <span>ZaidShaikh</span>
+            Hello, I'm <span>Arslan Shaikh</span>
           </h2>
           <p>Frontend Developer • Designer • Creator
             </p>
@@ -15,7 +15,7 @@ export default function Hero() {
         </div>
 
         <div className="hero-image">
-        <img src={zaidImage} alt="Zaid Shaikh" width="400" />
+        <img src={ars1image} alt="Zaid Shaikh" width="400" />
 
         </div>
       </div>
